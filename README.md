@@ -1,73 +1,47 @@
-# React + TypeScript + Vite
+# 💌 Date Invitation Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Một trang web nhỏ lãng mạn giúp bạn gửi lời mời hẹn hò một cách đặc biệt nhất đến người ấy.
 
-Currently, two official plugins are available:
+## ✨ Tính năng nổi bật
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Love Letter Aesthetic**: Thiết kế theo phong cách thư tình cổ điển với tông màu giấy da (Parchment) và đỏ Burgundy.
+- **Interactive Experience**: Hiệu ứng mở thư tinh tế dẫn dắt người xem vào nội dung chính.
+- **Vietnamese Support**: Sử dụng các font chữ viết tay (cursive) được tối ưu cho tiếng Việt, không lỗi dấu.
+- **Timeline Hẹn Hò**: Hiển thị lịch trình buổi tối một cách trực quan và đẹp mắt.
+- **RSVP Thông Minh**: 
+  - Nút "Em đồng ý" đi kèm hiệu ứng pháo hoa (confetti).
+  - Nút "Từ chối" vui nhộn (tự động chạy trốn khi rê chuột vào).
+- **Responsive Design**: Hiển thị hoàn hảo trên cả điện thoại và máy tính.
 
-## React Compiler
+## 🛠 Công nghệ sử dụng
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend**: React 19 + TypeScript
+- **Bundler**: Vite
+- **Styling**: Tailwind CSS v4
+- **Animation**: Framer Motion
+- **Icons**: Lucide React
+- **Effects**: Canvas Confetti
 
-## Expanding the ESLint configuration
+## 🚀 Khởi chạy local
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+1. Clone repository:
+```bash
+git clone https://github.com/nguyenngothuong/date-invitation.git
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+2. Cài đặt dependency:
+```bash
+npm install
 ```
+
+3. Chạy môi trường development:
+```bash
+npm run dev
+```
+
+## 🌐 Deployment
+
+Dự án hiện được deploy tại: [date-invitation.diginno.net](https://date-invitation.diginno.net)
+
+---
+Made with ❤️ by [Nguyen Ngo Thuong](https://github.com/nguyenngothuong)
